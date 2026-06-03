@@ -1,0 +1,38 @@
+@UrlShortener.Api_HostAddress = http://localhost:5241
+
+### Create short URL with custom code
+POST {{UrlShortener.Api_HostAddress}}/api/urls
+Content-Type: application/json
+
+{
+	"originalUrl": "https://learn.microsoft.com/dotnet",
+	"customCode": "docsdotnet",
+	"expiresAtUtc": null
+}
+
+### Create short URL with generated code
+POST {{UrlShortener.Api_HostAddress}}/api/urls
+Content-Type: application/json
+
+{
+	"originalUrl": "https://github.com",
+	"customCode": null,
+	"expiresAtUtc": null
+}
+
+### Resolve short URL without redirect
+GET {{UrlShortener.Api_HostAddress}}/api/urls/docsdotnet
+Accept: application/json
+
+### Redirect to original URL
+GET {{UrlShortener.Api_HostAddress}}/docsdotnet
+Accept: application/json
+
+### Health checks
+GET {{UrlShortener.Api_HostAddress}}/health/live
+Accept: application/json
+
+###
+GET {{UrlShortener.Api_HostAddress}}/health/ready
+Accept: application/json
+

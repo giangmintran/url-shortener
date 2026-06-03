@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/UrlShortener.Api/UrlShortener.Api.csproj" />
+  <Project Path="src/UrlShortener.Application/UrlShortener.Application.csproj" Id="410f7e18-882a-40f2-8d70-9c2542c6af5d" />
+  <Project Path="src/UrlShortener.Contracts/UrlShortener.Contracts.csproj" Id="dadeec35-d219-4037-b7df-ddaa9d15b619" />
+  <Project Path="src/UrlShortener.Domain/UrlShortener.Domain.csproj" Id="ef686409-683f-4ebc-abf2-c5dcf55e9cd5" />
+  <Project Path="src/UrlShortener.Infrastructure/UrlShortener.Infrastructure.csproj" />
+</Solution>

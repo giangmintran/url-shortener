@@ -1,0 +1,329 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Personal\\UrlShortener\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F81AD81-C8C6-8DAB-6227-4952E47F8922}|src\\UrlShortener.Infrastructure\\UrlShortener.Infrastructure.csproj|d:\\personal\\urlshortener\\src\\urlshortener.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F81AD81-C8C6-8DAB-6227-4952E47F8922}|src\\UrlShortener.Infrastructure\\UrlShortener.Infrastructure.csproj|solutionrelative:src\\urlshortener.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF686409-683F-4EBC-ABF2-C5DCF55E9CD5}|src\\UrlShortener.Domain\\UrlShortener.Domain.csproj|d:\\personal\\urlshortener\\src\\urlshortener.domain\\entities\\shorturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF686409-683F-4EBC-ABF2-C5DCF55E9CD5}|src\\UrlShortener.Domain\\UrlShortener.Domain.csproj|solutionrelative:src\\urlshortener.domain\\entities\\shorturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F81AD81-C8C6-8DAB-6227-4952E47F8922}|src\\UrlShortener.Infrastructure\\UrlShortener.Infrastructure.csproj|d:\\personal\\urlshortener\\src\\urlshortener.infrastructure\\generators\\base62generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F81AD81-C8C6-8DAB-6227-4952E47F8922}|src\\UrlShortener.Infrastructure\\UrlShortener.Infrastructure.csproj|solutionrelative:src\\urlshortener.infrastructure\\generators\\base62generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F81AD81-C8C6-8DAB-6227-4952E47F8922}|src\\UrlShortener.Infrastructure\\UrlShortener.Infrastructure.csproj|d:\\personal\\urlshortener\\src\\urlshortener.infrastructure\\cache\\rediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F81AD81-C8C6-8DAB-6227-4952E47F8922}|src\\UrlShortener.Infrastructure\\UrlShortener.Infrastructure.csproj|solutionrelative:src\\urlshortener.infrastructure\\cache\\rediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F81AD81-C8C6-8DAB-6227-4952E47F8922}|src\\UrlShortener.Infrastructure\\UrlShortener.Infrastructure.csproj|d:\\personal\\urlshortener\\src\\urlshortener.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F81AD81-C8C6-8DAB-6227-4952E47F8922}|src\\UrlShortener.Infrastructure\\UrlShortener.Infrastructure.csproj|solutionrelative:src\\urlshortener.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\interfaces\\ishortcodegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\interfaces\\ishortcodegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\interfaces\\icacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\interfaces\\icacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\interfaces\\iurlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\interfaces\\iurlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\features\\getoriginalurl\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\features\\getoriginalurl\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\features\\getoriginalurl\\handler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\features\\getoriginalurl\\handler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\features\\getoriginalurl\\query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\features\\getoriginalurl\\query.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\features\\createshorturl\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\features\\createshorturl\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\features\\createshorturl\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\features\\createshorturl\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\features\\createshorturl\\handler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\features\\createshorturl\\handler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|d:\\personal\\urlshortener\\src\\urlshortener.application\\features\\createshorturl\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{410F7E18-882A-40F2-8D70-9C2542C6AF5D}|src\\UrlShortener.Application\\UrlShortener.Application.csproj|solutionrelative:src\\urlshortener.application\\features\\createshorturl\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E65FA78-3ECB-1345-67C4-C8E04FBE8B6E}|src\\UrlShortener.Api\\UrlShortener.Api.csproj|d:\\personal\\urlshortener\\src\\urlshortener.api\\endpoints\\redirectshorturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E65FA78-3ECB-1345-67C4-C8E04FBE8B6E}|src\\UrlShortener.Api\\UrlShortener.Api.csproj|solutionrelative:src\\urlshortener.api\\endpoints\\redirectshorturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E65FA78-3ECB-1345-67C4-C8E04FBE8B6E}|src\\UrlShortener.Api\\UrlShortener.Api.csproj|d:\\personal\\urlshortener\\src\\urlshortener.api\\endpoints\\createshorturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E65FA78-3ECB-1345-67C4-C8E04FBE8B6E}|src\\UrlShortener.Api\\UrlShortener.Api.csproj|solutionrelative:src\\urlshortener.api\\endpoints\\createshorturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 230,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\UrlShortener.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:53:57.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Base62Generator.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Infrastructure\\Generators\\Base62Generator.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Infrastructure\\Generators\\Base62Generator.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Infrastructure\\Generators\\Base62Generator.cs",
+              "RelativeToolTip": "src\\UrlShortener.Infrastructure\\Generators\\Base62Generator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:53:43.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RedisCacheService.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Infrastructure\\Cache\\RedisCacheService.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Infrastructure\\Cache\\RedisCacheService.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Infrastructure\\Cache\\RedisCacheService.cs",
+              "RelativeToolTip": "src\\UrlShortener.Infrastructure\\Cache\\RedisCacheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:53:33.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\UrlShortener.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:53:02.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShortUrl.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Domain\\Entities\\ShortUrl.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Domain\\Entities\\ShortUrl.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Domain\\Entities\\ShortUrl.cs",
+              "RelativeToolTip": "src\\UrlShortener.Domain\\Entities\\ShortUrl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:52:49.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IShortCodeGenerator.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Interfaces\\IShortCodeGenerator.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Interfaces\\IShortCodeGenerator.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Interfaces\\IShortCodeGenerator.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Interfaces\\IShortCodeGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:52:20.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICacheService.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Interfaces\\ICacheService.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Interfaces\\ICacheService.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Interfaces\\ICacheService.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Interfaces\\ICacheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:52:16.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUrlRepository.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Interfaces\\IUrlRepository.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Interfaces\\IUrlRepository.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Interfaces\\IUrlRepository.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Interfaces\\IUrlRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:52:12.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Response.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Response.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Response.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Response.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:51:52.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Handler.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Handler.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Handler.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Handler.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Handler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:51:47.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Query.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Query.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Query.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Query.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Features\\GetOriginalUrl\\Query.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:51:36.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Response.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\CreateShortUrl\\Response.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Features\\CreateShortUrl\\Response.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\CreateShortUrl\\Response.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Features\\CreateShortUrl\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:51:27.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\CreateShortUrl\\Validator.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Features\\CreateShortUrl\\Validator.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\CreateShortUrl\\Validator.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Features\\CreateShortUrl\\Validator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:51:23.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Handler.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\CreateShortUrl\\Handler.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Features\\CreateShortUrl\\Handler.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\CreateShortUrl\\Handler.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Features\\CreateShortUrl\\Handler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:51:19.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Command.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\CreateShortUrl\\Command.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Application\\Features\\CreateShortUrl\\Command.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Application\\Features\\CreateShortUrl\\Command.cs",
+              "RelativeToolTip": "src\\UrlShortener.Application\\Features\\CreateShortUrl\\Command.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:51:15.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RedirectShortUrl.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Api\\Endpoints\\RedirectShortUrl.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Api\\Endpoints\\RedirectShortUrl.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Api\\Endpoints\\RedirectShortUrl.cs",
+              "RelativeToolTip": "src\\UrlShortener.Api\\Endpoints\\RedirectShortUrl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:50:50.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateShortUrl.cs",
+              "DocumentMoniker": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Api\\Endpoints\\CreateShortUrl.cs",
+              "RelativeDocumentMoniker": "src\\UrlShortener.Api\\Endpoints\\CreateShortUrl.cs",
+              "ToolTip": "D:\\Personal\\UrlShortener\\src\\UrlShortener.Api\\Endpoints\\CreateShortUrl.cs",
+              "RelativeToolTip": "src\\UrlShortener.Api\\Endpoints\\CreateShortUrl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:50:47.256Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
